@@ -34,7 +34,7 @@ This platform keeps growing through hard work together with my coworkers. Have f
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="docs/screenshots/01_home.png" alt="Home and example gallery"><br>Home and example gallery</td>
+    <td align="center" width="33%"><img src="docs/screenshots/01_results_shape_control.png" alt="Shape control results"><br>Shape control results</td>
     <td align="center" width="33%"><img src="docs/screenshots/02_results_contour.png" alt="Bar-force colour contour"><br>Bar-force colour contour</td>
     <td align="center" width="33%"><img src="docs/screenshots/03_optimisation.png" alt="Design optimisation convergence"><br>Design optimisation convergence</td>
   </tr>
