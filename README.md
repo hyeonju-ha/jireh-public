@@ -27,29 +27,48 @@ It is a MATLAB research platform for the analysis, shape control and optimizatio
 - Quantum surrogates: load decomposition with index-based quantum circuits, circuit previews and QUBO templates.
 - Paper-ready figures: graphs for papers and posters, exported as figures or CSV/MAT data.
 
-<p align="center">
-  <img src="docs/screenshots/00_example_gallery.png" alt="Example gallery" title="Example gallery" width="32%">
-  <img src="docs/screenshots/05_report.png" alt="HTML report for each run" title="HTML report for each run" width="32%">
-  <img src="docs/screenshots/06_paper_figures.png" alt="Paper-ready figures" title="Paper-ready figures" width="32%">
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/00_example_gallery.png" alt="Example gallery" width="270"></td>
+    <td align="center"><img src="docs/screenshots/05_report.png" alt="HTML run report" width="270"></td>
+    <td align="center"><img src="docs/screenshots/06_paper_figures.png" alt="Paper-ready figures" width="270"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Example gallery</b></sub></td>
+    <td align="center"><sub><b>HTML run report</b></sub></td>
+    <td align="center"><sub><b>Paper-ready figures</b></sub></td>
+  </tr>
+</table>
 
 ## Structural analysis and shape control
 
 The force method gives the bar forces in a structure, and the platform shows how the shape changes when those bar forces are adjusted. MATLAB results are verified against OpenSees models.
 
-<p align="center">
-  <img src="docs/screenshots/01_bar_forces.png" alt="Bar force colour contour" title="Bar force colour contour" width="32%">
-  <img src="docs/screenshots/02_shape_control.png" alt="Shape control with actuators" title="Shape control with actuators" width="32%">
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/01_bar_forces.png" alt="Bar-force colour contour" width="270"></td>
+    <td align="center"><img src="docs/screenshots/02_shape_control.png" alt="Actuator shape control" width="270"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Bar-force colour contour</b></sub></td>
+    <td align="center"><sub><b>Actuator shape control</b></sub></td>
+  </tr>
+</table>
 
 ## Design optimization and quantum surrogates
 
 Design alternatives are explored with metaheuristics and quadratic unconstrained binary optimization (QUBO). The research also asks whether quantum surrogates that approximate structural responses can be used in design optimization.
 
-<p align="center">
-  <img src="docs/screenshots/03_weight_history.png" alt="Weight history" title="Weight history" width="32%">
-  <img src="docs/screenshots/04_convergence.png" alt="Convergence" title="Convergence" width="32%">
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/03_weight_history.png" alt="Weight history" width="270"></td>
+    <td align="center"><img src="docs/screenshots/04_convergence.png" alt="Convergence" width="270"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Weight history</b></sub></td>
+    <td align="center"><sub><b>Convergence</b></sub></td>
+  </tr>
+</table>
 
 ## Development and availability
 
